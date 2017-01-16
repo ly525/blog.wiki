@@ -1,1 +1,0 @@
-1. ubuntu software install
