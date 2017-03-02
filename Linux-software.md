@@ -15,3 +15,5 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
  1. install [Guide DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-centos-7)
  2. `sudo systemctl status/start/reload/stop mongod`
  3. `mongo # mongo shell`
+2. [redis](http://sharadchhetri.com/2014/10/04/install-redis-server-centos-7-rhel-7/)
+3. [mysql]()
