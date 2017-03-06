@@ -1,1 +1,1 @@
-1. Linux软件安装和配置
+1. [Linux软件安装和配置](https://github.com/liuyanshi/gesang-fe-blog/wiki/Linux-software)
